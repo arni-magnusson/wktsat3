@@ -35,3 +35,8 @@ https://ices-eg.github.io/wg_WGTAFGOV/system/
 
 # QC dashboard
 
+https://github.com/ices-tools-prod/taf-qc-dashboard
+
+Uses the validator:
+
+https://github.com/ices-tools-prod/taf-qc-validator
