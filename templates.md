@@ -1,5 +1,6 @@
 # ices-taf-dev
 
-## category3-taf-template
-
-https://github.com/ices-taf-dev/category3-taf-template
+| Template  | Repository                                             |
+| --------- | ------------------------------------------------------ |
+| category3 | https://github.com/ices-taf-dev/category3-taf-template |
+| SS3       | https://github.com/ices-tools-dev/SS3_taf_template     |
